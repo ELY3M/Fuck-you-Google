@@ -9,20 +9,20 @@
     <TextView
         android:id="@+id/text"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="19dp"
         android:textAlignment="center"
         android:textColor="@color/aqua"
-        android:text="FUCK YOU!!!!!!!!!!!"/>
+        android:text="FUCK YOU!!!!!!!!!!! to Google!"/>
 
     <ImageView
         android:id="@+id/image"
-        android:layout_marginTop="100dp"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="100dp"
         android:contentDescription="FUCK YOU!!!!"
-        android:src="@drawable/black"
-        android:layout_gravity="center"
+        android:src="@drawable/green"
         android:adjustViewBounds="true" />
 
 
